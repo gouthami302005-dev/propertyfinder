@@ -145,3 +145,5 @@ Clearing site data resets Haven to its seed state. Deleting a listing also remov
 - Front-end demo only: no server, database, email delivery or payments.
 - Property images are remote Unsplash URLs, so an internet connection is required for photography.
 - Enquiries, search history and analytics are intentionally not stored.
+# propertyfinder
+A modern and responsive Property Finder SaaS application that helps users discover, search, and explore properties for sale and rent. Features include property listings, advanced search filters, property details, user authentication, favourites, and dashboards for managing property listings.
